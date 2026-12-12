@@ -1,0 +1,16 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+backend/uploads/
+
+# Node / Vite
+node_modules/
+frontend/dist/
+.DS_Store
